@@ -179,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Anantadhirya/LeetCode/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
 | [2256-minimum-average-difference](https://github.com/Anantadhirya/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Anantadhirya/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/Anantadhirya/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Anantadhirya/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Anantadhirya/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Anantadhirya/LeetCode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
@@ -511,6 +512,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Anantadhirya/LeetCode/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Anantadhirya/LeetCode/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Anantadhirya/LeetCode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/Anantadhirya/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2343-query-kth-smallest-trimmed-number](https://github.com/Anantadhirya/LeetCode/tree/main/2343-query-kth-smallest-trimmed-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Anantadhirya/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2451-odd-string-difference](https://github.com/Anantadhirya/LeetCode/tree/main/2451-odd-string-difference/) | Easy |
@@ -829,6 +831,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/Anantadhirya/LeetCode/tree/main/2190-most-frequent-number-following-key-in-an-array/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Anantadhirya/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2244-minimum-rounds-to-complete-all-tasks](https://github.com/Anantadhirya/LeetCode/tree/main/2244-minimum-rounds-to-complete-all-tasks/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/Anantadhirya/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/Anantadhirya/LeetCode/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/Anantadhirya/LeetCode/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2451-odd-string-difference](https://github.com/Anantadhirya/LeetCode/tree/main/2451-odd-string-difference/) | Easy |
@@ -1442,6 +1445,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1392-longest-happy-prefix](https://github.com/Anantadhirya/LeetCode/tree/main/1392-longest-happy-prefix/) | Hard |
 | [1668-maximum-repeating-substring](https://github.com/Anantadhirya/LeetCode/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [2223-sum-of-scores-of-built-strings](https://github.com/Anantadhirya/LeetCode/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+| [2301-match-substring-after-replacement](https://github.com/Anantadhirya/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3474-lexicographically-smallest-generated-string](https://github.com/Anantadhirya/LeetCode/tree/main/3474-lexicographically-smallest-generated-string/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
