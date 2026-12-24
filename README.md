@@ -948,6 +948,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0172-factorial-trailing-zeroes](https://github.com/Anantadhirya/LeetCode/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0223-rectangle-area](https://github.com/Anantadhirya/LeetCode/tree/main/0223-rectangle-area/) | Medium |
 | [0292-nim-game](https://github.com/Anantadhirya/LeetCode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Anantadhirya/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0343-integer-break](https://github.com/Anantadhirya/LeetCode/tree/main/0343-integer-break/) | Medium |
 | [0396-rotate-function](https://github.com/Anantadhirya/LeetCode/tree/main/0396-rotate-function/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Anantadhirya/LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -1286,6 +1287,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Anantadhirya/LeetCode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/Anantadhirya/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [2745-construct-the-longest-new-string](https://github.com/Anantadhirya/LeetCode/tree/main/2745-construct-the-longest-new-string/) | Medium |
 ## Design
 | Problem Name | Difficulty |
